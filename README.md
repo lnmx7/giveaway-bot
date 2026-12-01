@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/giveaway-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/giveaway_bot.zip)
 
 **Version:** 1.1.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `Giveaway` `discord.js` `Slash Commands` `Dark Studio`
 
 ## 🚀 Setup
