@@ -2,7 +2,7 @@
 
 > A Discord giveaway bot: a join/leave button with a live entry counter, multiple winners, an optional required role, end and reroll with one command, and it keeps running after a restart. No privileged intents needed. It also has /gsettings to change the giveaway color and emoji per server.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/giveaway-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/giveaway_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/giveaway-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/giveaway_bot.zip)
 
 **Version:** 1.1.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت قيف أواي (سحوبات) لديسكورد: زر دخول وانسحاب بعداد مشاركين يتحدث تلقائياً، عدة فائزين، رتبة مطلوبة للدخول، إنهاء وإعادة سحب بأمر واحد، ويكمل بعد إعادة تشغيل البوت. ما يحتاج أي Intent خاص. وفيه أمر /gsettings لتغيير لون وإيموجي القيف أواي لكل سيرفر.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/giveaway-bot/releases)
